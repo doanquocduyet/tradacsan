@@ -53,7 +53,9 @@
     {
       "t": "Đọc lá trà khô: màu, mùi, độ xoăn nói lên điều gì",
       "q": "Nhìn lá trà khô biết trà ngon không?",
-      "status": "todo"
+      "status": "done",
+      "slug": "nhin-la-tra-kho-biet-tra-ngon-khong",
+      "date": "2026-12-03"
     },
     {
       "t": "Bảo quản trà lá rời: hũ, túi, tủ lạnh, độ ẩm",
