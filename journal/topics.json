@@ -60,7 +60,9 @@
     {
       "t": "Bảo quản trà lá rời: hũ, túi, tủ lạnh, độ ẩm",
       "q": "Bảo quản trà thế nào để không mất hương?",
-      "status": "todo"
+      "status": "done",
+      "slug": "bao-quan-tra-the-nao-de-khong-mat-huong",
+      "date": "2026-12-10"
     },
     {
       "t": "Nước pha trà: nước máy, nước lọc, nước khoáng khác nhau ra sao",
