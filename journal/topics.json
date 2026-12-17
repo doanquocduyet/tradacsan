@@ -67,7 +67,9 @@
     {
       "t": "Nước pha trà: nước máy, nước lọc, nước khoáng khác nhau ra sao",
       "q": "Pha trà bằng nước gì ngon nhất?",
-      "status": "todo"
+      "status": "done",
+      "slug": "pha-tra-bang-nuoc-gi-ngon-nhat",
+      "date": "2026-12-17"
     },
     {
       "t": "Caffeine trong trà: loại nào nhiều, loại nào ít, uống tối được không",
