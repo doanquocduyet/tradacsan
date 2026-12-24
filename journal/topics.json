@@ -74,7 +74,9 @@
     {
       "t": "Caffeine trong trà: loại nào nhiều, loại nào ít, uống tối được không",
       "q": "Trà nào ít caffeine?",
-      "status": "todo"
+      "status": "done",
+      "slug": "tra-nao-it-caffeine",
+      "date": "2026-12-24"
     },
     {
       "t": "Trà xuân, trà hè, trà thu: hái mùa nào ngon nhất",
